@@ -1,0 +1,102 @@
+2026-06-19 03:43:23,366 | INFO | product_scraper | Scraping started from https://books.toscrape.com/catalogue/page-1.html
+2026-06-19 03:43:23,369 | INFO | product_scraper | Parsing page 1: https://books.toscrape.com/catalogue/page-1.html
+2026-06-19 03:43:24,300 | INFO | product_scraper | Found 20 products on page 1. Total: 20
+2026-06-19 03:43:24,878 | INFO | product_scraper | Parsing page 2: https://books.toscrape.com/catalogue/page-2.html
+2026-06-19 03:43:25,387 | INFO | product_scraper | Found 20 products on page 2. Total: 40
+2026-06-19 03:43:25,956 | INFO | product_scraper | Parsing page 3: https://books.toscrape.com/catalogue/page-3.html
+2026-06-19 03:43:26,715 | INFO | product_scraper | Found 20 products on page 3. Total: 60
+2026-06-19 03:43:27,293 | INFO | product_scraper | Parsing page 4: https://books.toscrape.com/catalogue/page-4.html
+2026-06-19 03:43:27,769 | INFO | product_scraper | Found 20 products on page 4. Total: 80
+2026-06-19 03:43:28,310 | INFO | product_scraper | Parsing page 5: https://books.toscrape.com/catalogue/page-5.html
+2026-06-19 03:43:28,801 | INFO | product_scraper | Found 20 products on page 5. Total: 100
+2026-06-19 03:43:29,343 | INFO | product_scraper | Parsing page 6: https://books.toscrape.com/catalogue/page-6.html
+2026-06-19 03:43:29,932 | INFO | product_scraper | Found 20 products on page 6. Total: 120
+2026-06-19 03:43:30,471 | INFO | product_scraper | Parsing page 7: https://books.toscrape.com/catalogue/page-7.html
+2026-06-19 03:43:30,960 | INFO | product_scraper | Found 20 products on page 7. Total: 140
+2026-06-19 03:43:31,500 | INFO | product_scraper | Parsing page 8: https://books.toscrape.com/catalogue/page-8.html
+2026-06-19 03:43:31,953 | INFO | product_scraper | Found 20 products on page 8. Total: 160
+2026-06-19 03:43:32,492 | INFO | product_scraper | Parsing page 9: https://books.toscrape.com/catalogue/page-9.html
+2026-06-19 03:43:33,095 | INFO | product_scraper | Found 20 products on page 9. Total: 180
+2026-06-19 03:43:33,642 | INFO | product_scraper | Parsing page 10: https://books.toscrape.com/catalogue/page-10.html
+2026-06-19 03:43:34,078 | INFO | product_scraper | Found 20 products on page 10. Total: 200
+2026-06-19 03:43:34,620 | INFO | product_scraper | Parsing page 11: https://books.toscrape.com/catalogue/page-11.html
+2026-06-19 03:43:35,111 | INFO | product_scraper | Found 20 products on page 11. Total: 220
+2026-06-19 03:43:35,651 | INFO | product_scraper | Parsing page 12: https://books.toscrape.com/catalogue/page-12.html
+2026-06-19 03:43:36,158 | INFO | product_scraper | Found 20 products on page 12. Total: 240
+2026-06-19 03:43:36,699 | INFO | product_scraper | Parsing page 13: https://books.toscrape.com/catalogue/page-13.html
+2026-06-19 03:43:37,316 | INFO | product_scraper | Found 20 products on page 13. Total: 260
+2026-06-19 03:43:37,868 | INFO | product_scraper | Parsing page 14: https://books.toscrape.com/catalogue/page-14.html
+2026-06-19 03:43:38,382 | INFO | product_scraper | Found 20 products on page 14. Total: 280
+2026-06-19 03:43:38,927 | INFO | product_scraper | Parsing page 15: https://books.toscrape.com/catalogue/page-15.html
+2026-06-19 03:43:39,406 | INFO | product_scraper | Found 20 products on page 15. Total: 300
+2026-06-19 03:43:39,960 | INFO | product_scraper | Parsing page 16: https://books.toscrape.com/catalogue/page-16.html
+2026-06-19 03:43:40,443 | INFO | product_scraper | Found 20 products on page 16. Total: 320
+2026-06-19 03:43:40,994 | INFO | product_scraper | Parsing page 17: https://books.toscrape.com/catalogue/page-17.html
+2026-06-19 03:43:41,499 | INFO | product_scraper | Found 20 products on page 17. Total: 340
+2026-06-19 03:43:42,043 | INFO | product_scraper | Parsing page 18: https://books.toscrape.com/catalogue/page-18.html
+2026-06-19 03:43:42,558 | INFO | product_scraper | Found 20 products on page 18. Total: 360
+2026-06-19 03:43:43,118 | INFO | product_scraper | Parsing page 19: https://books.toscrape.com/catalogue/page-19.html
+2026-06-19 03:43:43,611 | INFO | product_scraper | Found 20 products on page 19. Total: 380
+2026-06-19 03:43:44,161 | INFO | product_scraper | Parsing page 20: https://books.toscrape.com/catalogue/page-20.html
+2026-06-19 03:43:44,711 | INFO | product_scraper | Found 20 products on page 20. Total: 400
+2026-06-19 03:43:45,258 | INFO | product_scraper | Parsing page 21: https://books.toscrape.com/catalogue/page-21.html
+2026-06-19 03:43:45,750 | INFO | product_scraper | Found 20 products on page 21. Total: 420
+2026-06-19 03:43:46,306 | INFO | product_scraper | Parsing page 22: https://books.toscrape.com/catalogue/page-22.html
+2026-06-19 03:43:46,816 | INFO | product_scraper | Found 20 products on page 22. Total: 440
+2026-06-19 03:43:47,359 | INFO | product_scraper | Parsing page 23: https://books.toscrape.com/catalogue/page-23.html
+2026-06-19 03:43:47,840 | INFO | product_scraper | Found 20 products on page 23. Total: 460
+2026-06-19 03:43:48,380 | INFO | product_scraper | Parsing page 24: https://books.toscrape.com/catalogue/page-24.html
+2026-06-19 03:43:48,974 | INFO | product_scraper | Found 20 products on page 24. Total: 480
+2026-06-19 03:43:49,517 | INFO | product_scraper | Parsing page 25: https://books.toscrape.com/catalogue/page-25.html
+2026-06-19 03:43:50,001 | INFO | product_scraper | Found 20 products on page 25. Total: 500
+2026-06-19 03:43:50,539 | INFO | product_scraper | Parsing page 26: https://books.toscrape.com/catalogue/page-26.html
+2026-06-19 03:43:51,016 | INFO | product_scraper | Found 20 products on page 26. Total: 520
+2026-06-19 03:43:51,560 | INFO | product_scraper | Parsing page 27: https://books.toscrape.com/catalogue/page-27.html
+2026-06-19 03:43:52,165 | INFO | product_scraper | Found 20 products on page 27. Total: 540
+2026-06-19 03:43:52,706 | INFO | product_scraper | Parsing page 28: https://books.toscrape.com/catalogue/page-28.html
+2026-06-19 03:43:53,198 | INFO | product_scraper | Found 20 products on page 28. Total: 560
+2026-06-19 03:43:53,756 | INFO | product_scraper | Parsing page 29: https://books.toscrape.com/catalogue/page-29.html
+2026-06-19 03:43:54,258 | INFO | product_scraper | Found 20 products on page 29. Total: 580
+2026-06-19 03:43:54,807 | INFO | product_scraper | Parsing page 30: https://books.toscrape.com/catalogue/page-30.html
+2026-06-19 03:43:55,261 | INFO | product_scraper | Found 20 products on page 30. Total: 600
+2026-06-19 03:43:55,813 | INFO | product_scraper | Parsing page 31: https://books.toscrape.com/catalogue/page-31.html
+2026-06-19 03:43:56,373 | INFO | product_scraper | Found 20 products on page 31. Total: 620
+2026-06-19 03:43:56,928 | INFO | product_scraper | Parsing page 32: https://books.toscrape.com/catalogue/page-32.html
+2026-06-19 03:43:57,449 | INFO | product_scraper | Found 20 products on page 32. Total: 640
+2026-06-19 03:43:58,004 | INFO | product_scraper | Parsing page 33: https://books.toscrape.com/catalogue/page-33.html
+2026-06-19 03:43:58,474 | INFO | product_scraper | Found 20 products on page 33. Total: 660
+2026-06-19 03:43:59,028 | INFO | product_scraper | Parsing page 34: https://books.toscrape.com/catalogue/page-34.html
+2026-06-19 03:43:59,643 | INFO | product_scraper | Found 20 products on page 34. Total: 680
+2026-06-19 03:44:00,203 | INFO | product_scraper | Parsing page 35: https://books.toscrape.com/catalogue/page-35.html
+2026-06-19 03:44:00,708 | INFO | product_scraper | Found 20 products on page 35. Total: 700
+2026-06-19 03:44:01,263 | INFO | product_scraper | Parsing page 36: https://books.toscrape.com/catalogue/page-36.html
+2026-06-19 03:44:01,794 | INFO | product_scraper | Found 20 products on page 36. Total: 720
+2026-06-19 03:44:02,437 | INFO | product_scraper | Parsing page 37: https://books.toscrape.com/catalogue/page-37.html
+2026-06-19 03:44:03,071 | INFO | product_scraper | Found 20 products on page 37. Total: 740
+2026-06-19 03:44:03,795 | INFO | product_scraper | Parsing page 38: https://books.toscrape.com/catalogue/page-38.html
+2026-06-19 03:44:04,483 | INFO | product_scraper | Found 20 products on page 38. Total: 760
+2026-06-19 03:44:05,107 | INFO | product_scraper | Parsing page 39: https://books.toscrape.com/catalogue/page-39.html
+2026-06-19 03:44:05,629 | INFO | product_scraper | Found 20 products on page 39. Total: 780
+2026-06-19 03:44:06,199 | INFO | product_scraper | Parsing page 40: https://books.toscrape.com/catalogue/page-40.html
+2026-06-19 03:44:06,723 | INFO | product_scraper | Found 20 products on page 40. Total: 800
+2026-06-19 03:44:07,570 | INFO | product_scraper | Parsing page 41: https://books.toscrape.com/catalogue/page-41.html
+2026-06-19 03:44:08,068 | INFO | product_scraper | Found 20 products on page 41. Total: 820
+2026-06-19 03:44:08,660 | INFO | product_scraper | Parsing page 42: https://books.toscrape.com/catalogue/page-42.html
+2026-06-19 03:44:09,407 | INFO | product_scraper | Found 20 products on page 42. Total: 840
+2026-06-19 03:44:09,957 | INFO | product_scraper | Parsing page 43: https://books.toscrape.com/catalogue/page-43.html
+2026-06-19 03:44:10,476 | INFO | product_scraper | Found 20 products on page 43. Total: 860
+2026-06-19 03:44:11,132 | INFO | product_scraper | Parsing page 44: https://books.toscrape.com/catalogue/page-44.html
+2026-06-19 03:44:11,751 | INFO | product_scraper | Found 20 products on page 44. Total: 880
+2026-06-19 03:44:12,373 | INFO | product_scraper | Parsing page 45: https://books.toscrape.com/catalogue/page-45.html
+2026-06-19 03:44:12,872 | INFO | product_scraper | Found 20 products on page 45. Total: 900
+2026-06-19 03:44:13,444 | INFO | product_scraper | Parsing page 46: https://books.toscrape.com/catalogue/page-46.html
+2026-06-19 03:44:13,941 | INFO | product_scraper | Found 20 products on page 46. Total: 920
+2026-06-19 03:44:14,504 | INFO | product_scraper | Parsing page 47: https://books.toscrape.com/catalogue/page-47.html
+2026-06-19 03:44:14,998 | INFO | product_scraper | Found 20 products on page 47. Total: 940
+2026-06-19 03:44:15,567 | INFO | product_scraper | Parsing page 48: https://books.toscrape.com/catalogue/page-48.html
+2026-06-19 03:44:16,068 | INFO | product_scraper | Found 20 products on page 48. Total: 960
+2026-06-19 03:44:16,636 | INFO | product_scraper | Parsing page 49: https://books.toscrape.com/catalogue/page-49.html
+2026-06-19 03:44:17,179 | INFO | product_scraper | Found 20 products on page 49. Total: 980
+2026-06-19 03:44:18,200 | INFO | product_scraper | Parsing page 50: https://books.toscrape.com/catalogue/page-50.html
+2026-06-19 03:44:18,725 | INFO | product_scraper | Found 20 products on page 50. Total: 1000
+2026-06-19 03:44:18,819 | INFO | product_scraper | Scraping finished. Total products: 1000
